@@ -1,24 +1,32 @@
 package org.my.cache;
 
+import java.util.HashMap;
+import java.util.Map;
+
 class Cache<T> {
+  private final Map<String, T> cache = new HashMap<>();
+
   public void put(String key, T value) {
-    throw new UnsupportedOperationException("Not implemented yet");
+     cache.put(key, value);
   }
 
   public T get(String key) {
-    throw new UnsupportedOperationException("Not implemented yet");
+    return cache.get(key);
   }
 
   public T remove(String key) {
-    throw new UnsupportedOperationException("Not implemented yet");
+
+    return cache.remove(key);
   }
 
   public int size() {
-    throw new UnsupportedOperationException("Not implemented yet");
+
+    return cache.size();
   }
 
   public void clear() {
-    throw new UnsupportedOperationException("Not implemented yet");
+
+    cache.clear();
   }
 
 }
