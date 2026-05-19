@@ -4,21 +4,14 @@ import pizzacompany.enums.Topping;
 import java.util.List;
 
 public class Pizza {
-    private Size size;
-    private List<Topping> toppings;
+    private final Size size;
+    private final List<Topping> toppings;
 
     public Pizza(Size size, List<Topping> toppings) {
         this.size = size;
         this.toppings = toppings;
     }
 
-    public Size getSize() {
-        return size;
-    }
-
-    public List<Topping> getToppings() {
-        return toppings;
-    }
 
     public double getTotalPrice() {
         double total = size.getBasePrice();

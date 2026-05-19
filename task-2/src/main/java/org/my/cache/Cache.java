@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 class Cache<T> {
-  private Map<String, T> cache = new HashMap<>();
+  private final Map<String, T> cache = new HashMap<>();
 
   public void put(String key, T value) {
      cache.put(key, value);
